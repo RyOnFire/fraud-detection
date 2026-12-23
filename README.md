@@ -2,7 +2,7 @@
 
 An interactive web application that detects fraudulent credit card transactions using machine learning. Built with Python, scikit-learn, XGBoost, and Streamlit.
 
-**[Notebook walkthrough](notebooks/fraud_detection_walkthrough.ipynb)** | **[Sample data](data/sample_transactions.csv)**
+**[Live app](https://fraud-detection-hhndjf3h2etwsfnbscmdgg.streamlit.app)** | **[Notebook walkthrough](notebooks/fraud_detection_walkthrough.ipynb)** | **[Sample data](data/sample_transactions.csv)**
 
 ## Overview
 
