@@ -2,8 +2,8 @@ import pandas as pd
 import plotly.express as px
 from sklearn.preprocessing import StandardScaler
 
-def load_data():
-    df = pd.read_csv('creditcard.csv')
+def load_data(path='data/creditcard.csv'):
+    df = pd.read_csv(path)
 
     scaler = StandardScaler()
     df['Amount_Scaled'] = scaler.fit_transform(df[['Amount']])
