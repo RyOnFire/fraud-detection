@@ -8,8 +8,8 @@ st.set_page_config(page_title="Fraud Detection Dashboard", layout="wide")
 st.title('🔍 Fraud Detection Dashboard')
 
 # Load models
-xgb_model = joblib.load('xgb_model.pkl')
-rf_model = joblib.load('rf_model.pkl')
+xgb_model = joblib.load('models/xgb_model.pkl')
+rf_model = joblib.load('models/rf_model.pkl')
 
 # Sidebar
 st.sidebar.header("Settings")
@@ -40,7 +40,7 @@ if uploaded_file is not None:
 
         if st.button("Train Model on My Data"):
             with st.spinner("Training model on your data..."):
-                from model import train_model_with_smote
+                from src.model import train_model_with_smote
 
                 numeric_cols = df[feature_cols].select_dtypes(
                     include=['float64', 'int64']).columns.tolist()

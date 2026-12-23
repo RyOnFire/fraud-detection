@@ -4,7 +4,7 @@ from imblearn.over_sampling import SMOTE
 from sklearn.model_selection import train_test_split
 from xgboost import XGBClassifier
 import joblib
-from data import load_data
+from src.data import load_data
 
 
 def train_model_with_xgboost(features, labels):
@@ -47,6 +47,6 @@ if __name__ == "__main__":
     print("Random Forest Results:")
     print(classification_report(y_test, rf_model.predict(X_test)))
 
-    joblib.dump(xgb_model, 'xgb_model.pkl')
-    joblib.dump(rf_model, 'rf_model.pkl')
+    joblib.dump(xgb_model, 'models/xgb_model.pkl')
+    joblib.dump(rf_model, 'models/rf_model.pkl')
     print("Models saved!")
